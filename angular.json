@@ -61,18 +61,18 @@
         "serve": {
           "builder": "@angular-devkit/build-angular:dev-server",
           "options": {
-            "browserTarget": "angular11Map-app:build"
+            "buildTarget": "angular11Map-app:build"
           },
           "configurations": {
             "production": {
-              "browserTarget": "angular11Map-app:build:production"
+              "buildTarget": "angular11Map-app:build:production"
             }
           }
         },
         "extract-i18n": {
           "builder": "@angular-devkit/build-angular:extract-i18n",
           "options": {
-            "browserTarget": "angular11Map-app:build"
+            "buildTarget": "angular11Map-app:build"
           }
         },
         "test": {
